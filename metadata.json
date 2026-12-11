@@ -1,0 +1,8 @@
+{
+  "name": "Lembrar — Aniversários dos Amigos",
+  "description": "Aplicativo para cadastrar, acompanhar e organizar os aniversários dos seus amigos e ideias de presentes com suporte ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
